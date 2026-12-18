@@ -8,6 +8,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 
+## [1.0.3] - 2026-12-18
+
+### Changed
+- Update dependencies: `Microsoft.Extensions.Logging.Abstractions` 8.0.2 → 8.0.3, `StackExchange.Redis` 2.8.31 → 2.13.26, `StangaNetLib.Concurrency` 1.0.0 → 1.0.2, `StangaNetLib.Resilience` 1.0.0 → 1.0.2.
+- Update test dependencies and align repository tooling (EditorConfig, .gitattributes, .gitignore, Directory.Build.props).
+
 ## [1.0.2] - 2026-10-23
 
 ### Changed
@@ -30,7 +36,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Depends on `StangaNetLib.Concurrency` 1.0.0 and `StangaNetLib.Resilience` 1.0.0; Microsoft.Extensions.* pinned to 8.x; StackExchange.Redis 2.8.x (avoids ME 10 pull from Redis 3.x).
 - CI via shared StangaNet reusable workflow (push / PR / manual; publish outside PRs).
 
-[Unreleased]: https://github.com/StangaNet/StangaNetLib.Caching/compare/v1.0.2...HEAD
+[Unreleased]: https://github.com/StangaNet/StangaNetLib.Caching/compare/v1.0.3...HEAD
+[1.0.3]: https://github.com/StangaNet/StangaNetLib.Caching/compare/v1.0.2...v1.0.3
 [1.0.2]: https://github.com/StangaNet/StangaNetLib.Caching/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/StangaNet/StangaNetLib.Caching/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/StangaNet/StangaNetLib.Caching/releases/tag/v1.0.0
