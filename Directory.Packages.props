@@ -14,7 +14,7 @@
     <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.16" />
     <PackageVersion Include="Microsoft.Extensions.Options" Version="10.0.16" />
     <!-- 2.8.x keeps Microsoft.Extensions.* on 8.x (3.x pulls Logging.Abstractions 10+) -->
-    <PackageVersion Include="StackExchange.Redis" Version="2.13.26" />
+    <PackageVersion Include="StackExchange.Redis" Version="3.6.0" />
   </ItemGroup>
   <ItemGroup>
     <!-- Test infrastructure -->
