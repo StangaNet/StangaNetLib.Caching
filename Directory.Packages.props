@@ -4,8 +4,8 @@
   </PropertyGroup>
   <ItemGroup>
     <!-- StangaNetLib foundation — align with published 1.0.0 packages -->
-    <PackageVersion Include="StangaNetLib.Concurrency" Version="1.0.2" />
-    <PackageVersion Include="StangaNetLib.Resilience" Version="1.0.2" />
+    <PackageVersion Include="StangaNetLib.Concurrency" Version="2.0.0" />
+    <PackageVersion Include="StangaNetLib.Resilience" Version="2.0.0" />
     <!-- Runtime dependencies — Microsoft.Extensions.* on the lowest TFM line (net10) for multi-targeting (net10/net11) -->
     <PackageVersion Include="Microsoft.Extensions.Caching.Memory" Version="10.0.16" />
     <PackageVersion Include="Microsoft.Extensions.Configuration.Abstractions" Version="10.0.16" />
