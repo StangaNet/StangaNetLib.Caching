@@ -8,6 +8,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 
+## [2.0.0] - 2026-12-18
+
+### Removed
+- **Breaking:** drop the `net8.0` and `net9.0` target frameworks — .NET 8 and .NET 9 reached end of support on 2026-11-10. Projects on .NET 8/9 can keep using 1.0.3; the 1.x line is deprecated and receives no further updates.
+
+### Changed
+- Target `net10.0` and `net11.0`; build with .NET SDK 11. No public API changes.
+- Update dependencies: `Microsoft.Extensions.Caching.Memory` 8.0.1 → 10.0.16, `Microsoft.Extensions.Configuration.Abstractions` 8.0.0 → 10.0.16, `Microsoft.Extensions.Configuration.Binder` 8.0.2 → 10.0.16, `Microsoft.Extensions.DependencyInjection.Abstractions` 8.0.2 → 10.0.16, `Microsoft.Extensions.Logging.Abstractions` 8.0.3 → 10.0.16, `Microsoft.Extensions.Options` 8.0.2 → 10.0.16, `StackExchange.Redis` 2.13.26 → 3.6.0, `StangaNetLib.Concurrency` 1.0.2 → 2.0.0, `StangaNetLib.Resilience` 1.0.2 → 2.0.0.
+- Update test dependencies.
+
 ## [1.0.3] - 2026-12-18
 
 ### Changed
@@ -36,7 +46,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Depends on `StangaNetLib.Concurrency` 1.0.0 and `StangaNetLib.Resilience` 1.0.0; Microsoft.Extensions.* pinned to 8.x; StackExchange.Redis 2.8.x (avoids ME 10 pull from Redis 3.x).
 - CI via shared StangaNet reusable workflow (push / PR / manual; publish outside PRs).
 
-[Unreleased]: https://github.com/StangaNet/StangaNetLib.Caching/compare/v1.0.3...HEAD
+[Unreleased]: https://github.com/StangaNet/StangaNetLib.Caching/compare/v2.0.0...HEAD
+[2.0.0]: https://github.com/StangaNet/StangaNetLib.Caching/compare/v1.0.3...v2.0.0
 [1.0.3]: https://github.com/StangaNet/StangaNetLib.Caching/compare/v1.0.2...v1.0.3
 [1.0.2]: https://github.com/StangaNet/StangaNetLib.Caching/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/StangaNet/StangaNetLib.Caching/compare/v1.0.0...v1.0.1
